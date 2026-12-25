@@ -1,7 +1,7 @@
 # CAJA NEGRA DE INVESTIGACIÓN · REGISTRO TEÓRICO Y TÉCNICO
 ## Del Espacio Geográfico Híbrido al Gemelo Digital
 
-**Autor:** Juan Correa  
+**Autor:** Juan Correa / GeoIA
 **Nota sobre la investigación:** Esta investigación es de carácter independiente, sin respaldo académico institucional, y surge de la necesidad de encontrar respuestas a interrogantes que emergen en el día a día del autor.  
 **Propósito del registro:** Documentar de manera progresiva, estructurada y exhaustiva el marco teórico, las articulaciones conceptuales, los mapas estructurales, los supuestos de exploración, el estado del arte tecnológico y las reflexiones finales en torno a la relación entre espacio geográfico, dimensión digital y gemelos digitales.
 
